@@ -91,7 +91,7 @@ function renderUsersToDom(userList) {
 
 renderUsersToDom(allUsers);
 
-// 加分与减分功能（data-name + jQuery 写法）
+// 加分与减分功能（data-name + jQuery）
 function incrementPoints(name) {
     const user = allUsers.find((user) => user.name === name);
     user.points += 1;
